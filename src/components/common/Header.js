@@ -228,7 +228,7 @@ const Header = () => {
                   </div>
                   <nav className='py-1'>
                     {user?.role === ROLE.ADMIN && (
-                      <Link href={"/admin-panel/all-products"} className='block px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-tech-blue transition-colors'>Admin Panel</Link>
+                      <Link href={"/admin/all-products"} className='block px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-tech-blue transition-colors'>Admin Panel</Link>
                     )}
                     <button
                       onClick={handleLogout}
@@ -368,7 +368,7 @@ const Header = () => {
                 </div>
                 {user?.role === ROLE.ADMIN && (
                   <Link
-                    href="/admin-panel/all-products"
+                    href="/admin/all-products"
                     onClick={() => setMenuDisplay(false)}
                     className='block py-3 text-white/90'
                   >

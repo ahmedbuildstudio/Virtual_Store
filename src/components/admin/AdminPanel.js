@@ -36,22 +36,22 @@ const AdminPanel = ({ children }) => {
     const navItems = [
         {
             name: 'All Products',
-            path: '/admin-panel/all-products',
+            path: '/admin/all-products',
             icon: MdInventory2
         },
         {
             name: 'All Users',
-            path: '/admin-panel/all-users',
+            path: '/admin/all-users',
             icon: MdPeople
         },
         {
             name: 'All Orders',
-            path: '/admin-panel/all-orders',
+            path: '/admin/all-orders',
             icon: MdAssignmentReturn
         },
         {
             name: 'All Reviews',
-            path: '/admin-panel/all-reviews',
+            path: '/admin/all-reviews',
             icon: MdRateReview
         }
     ]

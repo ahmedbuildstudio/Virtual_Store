@@ -103,7 +103,7 @@ const LoginForm = () => {
         const role = dataApi.data?.user?.role;
         if (role === 'admin') {
           toast.success('Welcome Admin!');
-          router.push('/admin-panel');
+          router.push('/admin');
         } else {
           router.push('/');
         }

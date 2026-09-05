@@ -137,7 +137,7 @@ const SignUpForm = () => {
           const role = dataApi.data.user?.role;
           if (role === 'admin') {
             toast.success('Welcome Admin! You now have access to the admin panel.');
-            router.push('/admin-panel');
+            router.push('/admin');
           } else {
             router.push('/');
           }
